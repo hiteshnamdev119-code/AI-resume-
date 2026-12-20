@@ -1,0 +1,1 @@
+Machine Learning Engineer. We need a candidate with 2+ years of experience in Python, machine learning, deep learning and NLP. Must know TensorFlow or PyTorch, scikit-learn, pandas, numpy and SQL. Experience with Docker, Git and REST API deployment (Flask or FastAPI) is a plus. Good problem solving and communication skills required.

@@ -1,0 +1,2 @@
+Amit Singh | amit@mail.com
+Full Stack Developer with 4 years of experience. Skills: JavaScript, React, Node.js, HTML, CSS, MongoDB, MySQL, REST API, Git, Docker, AWS, agile, teamwork. Built e-commerce platforms and deployed on AWS.

@@ -1,0 +1,2 @@
+Rahul Sharma | rahul@mail.com | +91 9876543210
+Machine Learning Engineer with 3 years of experience. Skills: Python, machine learning, deep learning, NLP, TensorFlow, PyTorch, scikit-learn, pandas, numpy, SQL, Docker, Git, Flask, REST API. Built a text classification system and deployed models with Docker. Strong problem solving and communication.

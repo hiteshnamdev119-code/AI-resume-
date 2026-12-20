@@ -1,0 +1,2 @@
+Neha Gupta | neha@mail.com
+B.Tech AIML student. Skills: Python, C++, data structures, algorithms, machine learning, scikit-learn, pandas. Built a medical chatbot and a student performance predictor as academic projects. Eager to learn deep learning and NLP.

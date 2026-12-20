@@ -1,0 +1,2 @@
+Sneha Iyer | sneha@mail.com
+NLP Engineer with 2 years of experience. Skills: Python, NLP, natural language processing, transformers, spacy, PyTorch, deep learning, machine learning, pandas, numpy, FastAPI, Git, Docker, LLM, generative ai. Built a resume parser and a question answering system. Strong problem solving.

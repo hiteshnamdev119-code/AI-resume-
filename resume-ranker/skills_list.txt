@@ -1,0 +1,56 @@
+python
+java
+c++
+c
+javascript
+sql
+mysql
+mongodb
+html
+css
+react
+node.js
+flask
+django
+fastapi
+machine learning
+deep learning
+nlp
+natural language processing
+computer vision
+opencv
+tensorflow
+keras
+pytorch
+scikit-learn
+pandas
+numpy
+matplotlib
+data analysis
+data visualization
+data structures
+algorithms
+statistics
+power bi
+tableau
+excel
+git
+github
+docker
+kubernetes
+aws
+azure
+linux
+rest api
+streamlit
+spacy
+transformers
+llm
+generative ai
+big data
+spark
+hadoop
+agile
+communication
+teamwork
+problem solving

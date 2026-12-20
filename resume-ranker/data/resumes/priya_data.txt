@@ -1,0 +1,2 @@
+Priya Verma | priya@mail.com
+Data Analyst with 2 years of experience. Skills: Python, SQL, pandas, numpy, matplotlib, data visualization, Power BI, Excel, statistics, scikit-learn. Created dashboards and basic machine learning models for sales prediction. Good communication and teamwork.
